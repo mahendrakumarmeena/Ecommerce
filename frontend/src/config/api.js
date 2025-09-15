@@ -1,0 +1,97 @@
+const BASE_URL = process.env.REACT_APP_BASE_URL;
+
+
+ const SummaryApi = {
+    signUp:{
+        url:`${BASE_URL}/api/signup`,
+        method:"post",
+    },
+    Login:{
+        url:`${BASE_URL}/api/login`,
+        method:"post",
+    },
+    Logout:{
+        url:`${BASE_URL}/api/logout`,
+        method:"get",
+    },
+    current_user:{
+        url:`${BASE_URL}/api/user-details`,
+        method:"get",
+    },
+    allUsers:{
+        url:`${BASE_URL}/api/all-users`,
+        method:"get",
+    },
+    updateUser:{
+        url:`${BASE_URL}/api/update-user`,
+        method:"post",
+    },
+    uploadProduct:{
+        url:`${BASE_URL}/api/upload-product`,
+        method:"post",
+    },
+    allProducts:{
+        url:`${BASE_URL}/api/get-product`,
+        method:"get",
+    },
+    updateProduct:{
+        url:`${BASE_URL}/api/update-product`,
+        method:"post",
+    },
+    getAllCategoryProduct:{
+        url:`${BASE_URL}/api/get-CategoryProduct`,
+        method:"get",
+    },
+    getSingleCategoryProduct:{
+        url:`${BASE_URL}/api/get-Single-category-product`,
+        method:"post",
+    },
+    getProductDetails:{
+        url:`${BASE_URL}/api/get-product-details`,
+        method:"post",
+    },
+    addToCart:{
+        url:`${BASE_URL}/api/addtocart`,
+        method:"post",
+    },
+    countProduct:{
+        url:`${BASE_URL}/api/countProduct`,
+        method:"get",
+    },
+    viewCartProduct:{
+        url:`${BASE_URL}/api/view-cart-product`,
+        method:"get",
+    },
+    updateCart:{
+        url:`${BASE_URL}/api/update-cart-product`,
+        method:"post",
+    },
+    RemoveItem:{
+        url:`${BASE_URL}/api/remove-item`,
+        method:"post",
+    },
+    searchProduct:{
+        url:`${BASE_URL}/api/search`,
+        method:"get",
+    },
+    filterProduct:{
+        url:`${BASE_URL}/api/filter-product`,
+        method:"post",
+    },
+
+    
+    addNewAddress:{
+        url:`${BASE_URL}/api/add-new-address`,
+        method:"post",
+    },
+    getAddress:{
+        url:`${BASE_URL}/api/get-address`,
+        method:"get",
+    },
+    paymentOreder:{
+        url:`${BASE_URL}/api/checkout`,
+        method:"post",
+    },
+}
+
+export default SummaryApi;
